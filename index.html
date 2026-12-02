@@ -219,18 +219,32 @@
         </symbol>
       </defs>
     </svg>
-    <nav aria-label="Hauptnavigation" class="hidden md:flex fixed top-0 inset-x-0 z-50 bg-[#fbfaf8] backdrop-blur-md border-b transition-all duration-300">
-      <div class="container mx-auto max-w-6xl h-24 flex items-center justify-between"><a href="#start" aria-label="Zurück zum Seitenanfang" class="text-2xl font-serif text-slate-900 flex items-center outline-none"> LP-<span class="italic text-[#38bdf8]">SWIM</span></a>
-        <div class="flex items-center gap-8 text-sm font-semibold text-slate-500"><a href="#angebote" class="hover:text-slate-900 transition-colors">Angebote</a><a href="#standorte" class="hover:text-slate-900 transition-colors">Standorte</a><a href="#ablauf" class="hover:text-slate-900 transition-colors">Ablauf</a><button type="button" data-open-modal="preisModal" class="hover:text-slate-900 transition-colors outline-none">Preise</button></div>
-      </div>
-    </nav>
-    <nav class="md:hidden fixed top-0 inset-x-0 z-50 bg-[#fbfaf8] backdrop-blur-md h-20 flex items-center justify-between px-6 border-b border-slate-100/60 transition-transform duration-300"><a href="#start" class="text-xl font-serif text-slate-900"> LP-<span class="italic text-[#38bdf8]">SWIM</span></a>
-      <div class="relative"><button type="button" id="mobile-menu-btn" class="flex items-center justify-center w-10 h-10 rounded-full bg-white border border-slate-200/80 text-slate-700 shadow-sm outline-none transition-transform active:scale-95" aria-label="Menü öffnen" aria-expanded="false"><svg class="w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg></button>
-        <div id="mobile-dropdown" class="mobile-nav-popup absolute top-[calc(100%+0.75rem)] right-0 w-[calc(100vw-3rem)] max-w-xs bg-white/95 backdrop-blur-xl border border-slate-100/90 rounded-[2rem] shadow-2xl shadow-slate-900/10 p-3 flex flex-col gap-1 z-50 transition-all duration-300 ease-out origin-top-right"><a href="#angebote" class="block w-full px-5 py-3 text-slate-700 font-medium text-sm text-center rounded-2xl hover:bg-slate-50 active:bg-sky-50 active:text-[#38bdf8] transition-colors">Angebote</a><a href="#standorte" class="block w-full px-5 py-3 text-slate-700 font-medium text-sm text-center rounded-2xl hover:bg-slate-50 active:bg-sky-50 active:text-[#38bdf8] transition-colors">Standorte</a><a href="#ablauf" class="block w-full px-5 py-3 text-slate-700 font-medium text-sm text-center rounded-2xl hover:bg-slate-50 active:bg-sky-50 active:text-[#38bdf8] transition-colors">Ablauf</a><button type="button" class="block w-full px-5 py-3 text-slate-700 font-medium text-sm text-center rounded-2xl hover:bg-slate-50 active:bg-sky-50 active:text-[#38bdf8] transition-colors" data-open-modal="preisModal">Preise</button></div>
+    <nav aria-label="Hauptnavigation" class="fixed top-0 inset-x-0 z-50 bg-[#fbfaf8] backdrop-blur-md border-b border-slate-100/60 transition-transform duration-300">
+      <div class="container mx-auto max-w-6xl h-20 flex items-center justify-between">
+        <a href="#start" aria-label="Zurück zum Seitenanfang" class="text-xl md:text-2xl font-serif text-slate-900 flex items-center outline-none">LP-<span class="italic text-[#38bdf8]">SWIM</span></a>
+        <div class="relative">
+          <button type="button" id="mobile-menu-btn" class="flex items-center justify-center w-10 h-10 rounded-full bg-white border border-slate-200/80 text-slate-700 shadow-sm outline-none hover:border-slate-300 transition-all active:scale-95" aria-label="Menü öffnen" aria-expanded="false">
+            <svg class="w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+          <div id="mobile-dropdown" class="mobile-nav-popup absolute top-[calc(100%+0.75rem)] right-0 w-[calc(100vw-3rem)] max-w-xs bg-white/95 backdrop-blur-xl border border-slate-100/90 rounded-[2rem] shadow-2xl shadow-slate-900/10 p-3 flex flex-col gap-1 z-50 transition-all duration-300 ease-out origin-top-right">
+            <a href="#angebote" class="block w-full px-5 py-3 text-slate-700 font-medium text-sm text-center rounded-2xl hover:bg-slate-50 active:bg-sky-50 active:text-[#38bdf8] transition-colors">Angebote</a>
+            <a href="#standorte" class="block w-full px-5 py-3 text-slate-700 font-medium text-sm text-center rounded-2xl hover:bg-slate-50 active:bg-sky-50 active:text-[#38bdf8] transition-colors">Standorte</a>
+            <a href="#ablauf" class="block w-full px-5 py-3 text-slate-700 font-medium text-sm text-center rounded-2xl hover:bg-slate-50 active:bg-sky-50 active:text-[#38bdf8] transition-colors">Ablauf</a>
+            <button type="button" class="block w-full px-5 py-3 text-slate-700 font-medium text-sm text-center rounded-2xl hover:bg-slate-50 active:bg-sky-50 active:text-[#38bdf8] transition-colors" data-open-modal="preisModal">Preise</button>
+            <div class="border-t border-slate-200 pt-2 mt-1">
+              <a href="#horizon" class="flex items-center justify-center gap-2 w-full px-5 py-3 text-[#38bdf8] font-semibold text-sm text-center rounded-2xl hover:bg-brand-50 active:bg-sky-50 transition-colors">
+                <svg aria-hidden="true" class="w-4 h-4">
+                  <use href="#icon-gamepad"></use>
+                </svg>
+                <span>LP-Game</span>
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
     </nav>
     <header id="start" tabindex="-1" class="relative overflow-hidden outline-none bg-white hero-fullscreen">
